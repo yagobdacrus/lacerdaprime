@@ -15,7 +15,7 @@ app.use(cors({
     'http://localhost:3000', 
     'http://127.0.0.1:5500',
     'https://lacerdaprime.vercel.app',
-    'https://lacerdaprime.vercel.app'
+    'https://lacerda-prime.vercel.app'
   ],
   credentials: false
 }));
