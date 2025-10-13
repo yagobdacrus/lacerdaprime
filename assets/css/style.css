@@ -1,0 +1,1453 @@
+:root {
+    /* Paleta Hospitalar Adaptada para Consultoria */
+    --dark-bg: #F8F9FA;           /* Cinza muito claro para fundo principal */
+    /*--header-bg: #2B5797;*/       
+    --header-bg: #1E3D6B;  /* Azul médico profissional */
+    --primary: #2B5797;           /* Azul médico - confiança e seriedade */
+    --primary-dark: #1e3d6b;      /* Azul mais escuro para hover */
+    --secondary: #4CAF50;         /* Verde médico - saúde empresarial */
+    --text-light: #FFFFFF;        /* Branco puro */
+    --text-dark: #343A40;         /* Cinza escuro para textos */
+    --form-bg: #E8F4FD;           /* Azul claro suave */
+    --form-text: #2B5797;         /* Azul médico para texto do form */
+    --whatsapp: #25D366;          /* Verde WhatsApp */
+    --whatsapp-hover: #128C7E;    /* Verde WhatsApp hover */
+    --accent-light: #E8F4FD;      /* Azul claro para backgrounds */
+    --border-light: #DEE2E6;      /* Cinza claro para bordas */
+    --success: #4CAF50;           /* Verde para elementos positivos */
+    --warning: #FF8C00;           /* Laranja suave para alertas */
+    --header-h: 72px; /* altura fixa do header */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--dark-bg);
+    color: var(--text-dark);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    padding-top: var(--header-h);
+}
+
+h1, h2, h3, h4 {
+    font-weight: 600;
+    line-height: 1.3;
+    color: var(--primary);
+}
+
+h1 { font-size: 2.8rem; }
+h2 { font-size: 2.2rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.2rem; }
+
+p {
+    margin-bottom: 1.5rem;
+    color: var(--text-dark);
+    opacity: 0.8;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+ol {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+.container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1.5rem;
+}
+
+section {
+    padding: 5rem 0;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 3.5rem;
+}
+
+.section-title h2 {
+    position: relative;
+    display: inline-block;
+    padding-bottom: 1rem;
+}
+
+.section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 80px;
+    height: 3px;
+    background: var(--secondary);
+}
+
+/* Botão com mais destaque */
+.hero-content .btn {
+    font-size: 1.1rem;
+    padding: 0.9rem 2rem;
+    background: var(--primary);
+    color: var(--text-light);
+    border: none;
+    border-radius: 6px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    /*font-size: 1.1rem;
+    padding: 1rem 2.5rem;
+    border: 2px solid var(--text-light);
+    transition: all 0.3s ease;*/
+}
+
+.hero-content .btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem 2rem;
+    background: var(--primary);
+    color: var(--text-light);
+    border-radius: 6px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 8px rgba(43, 87, 151, 0.2);
+}
+
+.btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(43, 87, 151, 0.3);
+}
+
+header {
+    background-color: var(--header-bg);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 2000;           /* já com o valor maior */
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0,0,0,.1);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.logo-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    position: relative;
+}
+
+.diamond {
+    position: absolute;
+    border: 2px solid var(--text-light);
+    transform: rotate(45deg);
+}
+
+.diamond-large {
+    width: 2rem;
+    height: 2rem;
+}
+
+.diamond-medium {
+    width: 1.3rem;
+    height: 1.3rem;
+}
+
+.diamond-small {
+    width: 0.6rem;
+    height: 0.6rem;
+}
+
+.logo-text {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: var(--text-light);
+}
+
+.nav-container {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.nav-main ul {
+    display: flex;
+    gap: 2rem;
+}
+
+.nav-main a {
+    color: var(--text-light);
+    font-weight: 500;
+    position: relative;
+    padding: 0.5rem 0;
+    transition: all 0.3s;
+}
+
+.nav-main a:hover {
+    color: var(--accent-light);
+}
+
+.nav-main a::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: var(--secondary);
+    transition: width 0.3s;
+}
+
+.nav-main a:hover::after {
+    width: 100%;
+}
+
+/* Accordion Styles */
+.accordion-container {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.accordion-card {
+    background: var(--text-light);
+    border-radius: 10px;
+    margin-bottom: 15px;
+    box-shadow: 0 3px 10px rgba(30, 61, 107, 0.1);
+    overflow: hidden;
+    border-left: 4px solid var(--primary);
+    border-top: 4px solid transparent;
+    transition: all 0.3s ease;
+
+}
+
+.accordion-card:hover {
+    transform: translateY(-5px); /* move o card 5px para cima */
+    box-shadow: 0 8px 25px rgba(30, 61, 107, 0.1);
+    border-top-color: var(--secondary);
+}
+
+.accordion-header {
+    width: 100%;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    text-align: left;
+}
+
+.accordion-icon {
+    color: var(--primary);
+    font-size: 1.5rem;
+    min-width: 30px;
+}
+
+.accordion-header h3 {
+    flex: 1;
+    margin: 0;
+    color: var(--primary);
+}
+
+.accordion-arrow {
+    transition: transform 0.3s ease;
+    color: var(--primary);
+}
+
+.accordion-card.active .accordion-arrow {
+    transform: rotate(180deg);
+}
+
+.accordion-content {
+    max-height: 0;
+    overflow: hidden;
+    padding: 0 2rem;
+    transition: all 0.5s ease; /* Aumentei o tempo para acomodar mais conteúdo */
+}
+
+.accordion-card.active .accordion-content {
+    max-height: 1500px; /* Aumentei para acomodar o novo conteúdo */
+    padding: 0 2rem 1.5rem;
+}
+
+.accordion-content ul {
+    margin: 1rem 0 1.5rem 0;
+}
+
+.accordion-content li {
+    margin-bottom: 0.6rem;
+    position: relative;
+    padding-left: 1rem;
+    line-height: 1.4;
+}
+
+.accordion-content li:before {
+    content: "•";
+    color: var(--secondary);
+    position: absolute;
+    left: 0;
+}
+
+/* Resumo do serviço */
+.service-summary {
+    background: var(--accent-light);
+    padding: 1rem;
+    border-radius: 8px;
+    margin-top: 0.5rem;
+    margin-bottom: 1rem;
+    font-style: italic;
+    color: var(--primary);
+    border-left: 3px solid var(--secondary);
+}
+
+/* Container para os botões de ação */
+.service-actions {
+    margin-top: 1.5rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border-light);
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+/* Estilo dos botões "Saiba Mais" */
+.saiba-mais-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.6rem 1.2rem;
+    background: var(--primary);
+    color: var(--text-light);
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(43, 87, 151, 0.2);
+}
+
+.saiba-mais-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-1px);
+    box-shadow: 0 4px 8px rgba(43, 87, 151, 0.3);
+    color: var(--text-light);
+}
+
+.saiba-mais-btn i {
+    font-size: 0.8rem;
+    transition: transform 0.3s ease;
+}
+
+.saiba-mais-btn:hover i {
+    transform: translateX(2px);
+}
+
+/* Logo Styles */
+/* Logo principal no cabeçalho */
+.logo-img {
+    /* Aumentamos a altura padrão para dar maior destaque ao logotipo */
+    height: 40px;
+    width: auto;
+    transform: scale(1.8); /* aumenta ~30% */
+    transform-origin: left center; /* ajusta o ponto de expansão */
+    /*filter: brightness(0) invert(1);*/
+   /*/ transition: all 0.3s ease;*/
+}
+
+.footer-logo-img {
+    height: 40px;
+    width: auto;
+    filter: brightness(0) invert(1);
+    opacity: 0.8;
+}
+
+/* Hero Section */
+#home {
+    /*height: 100vh;*/
+    /*min-height: 800px;*/
+    min-height: 100vh;
+    height: auto;
+    display: flex;
+    align-items: center;
+    background: url('../img/home1.png') no-repeat center center/cover;
+    padding-top: 5rem;
+    position: relative;
+}
+
+#home::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4); /* Ajuste a opacidade conforme necessário */
+    /*background: linear-gradient(to right, rgba(30, 61, 107, 0.7) 0%, rgba(30, 61, 107, 0.4) 100%);*/
+    z-index: 0;
+}
+
+.hero-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    position: relative;
+    z-index: 1;
+    padding: 1rem; /* Espaçamento mínimo */
+}
+
+.hero-content h1 {
+    margin-bottom: 1.5rem;
+    color: var(--text-light);
+    font-size: 2.8rem;
+    font-weight: 600;
+    line-height: 1.2;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-content p {
+    font-size: 1.25rem;
+    margin-bottom: 2.5rem;
+    color: var(--text-light);
+    text-shadow: 0 1px 2px rgba(0, 0, 0, 0.3);
+    line-height: 1.6;
+}
+
+/* About Section */
+#about {
+    background-color: var(--text-light);
+}
+
+.about-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
+.about-top {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 2.5rem;
+    align-items: start;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.quem_somos {
+    text-align: justify;
+
+}
+
+.alinhamento {
+    text-align: justify;
+}
+
+.compliance-box p {
+    text-align: justify;
+}
+
+.cta-section p {
+    text-align: justify;
+}
+
+.highlight-box p {
+    text-align: justify;
+}
+
+.warning-box p {
+    text-align: justify;
+}
+
+.expertise-box p {
+    text-align: justify;
+}
+
+.about-image {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(43, 87, 151, 0.15);
+    position: relative;
+    height: fit-content;
+    display: flex;
+    flex-direction: column;
+}
+
+.about-image img { 
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.3s ease;
+    object-fit: cover;
+}
+
+.about-image:hover img {
+    transform: scale(1.03);
+}
+
+
+.ceo-info {
+    text-align: center;
+    padding: 1rem;
+    background: var(--accent-light);
+    border-top: 3px solid var(--secondary);
+}
+
+.ceo-info h4 {
+    margin-bottom: 0.3rem;
+    color: var(--primary);
+}
+
+.ceo-info p {
+    margin: 0;
+    font-size: 0.9rem;
+    opacity: 0.8;
+}
+
+.values {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+    margin-top: 0;
+    width: 100%;
+}
+
+/* Bolinhas (disc) apenas na lista de Valores */
+.values .value-card ul {
+  list-style: disc;         /* traz de volta a bolinha */
+  padding-left: 1.25rem;    /* espaço para a bolinha */
+  margin: 0.5rem 0 0;       /* ajuste opcional */
+}
+.values .value-card li {
+  margin: 0.35rem 0;
+}
+/* cor da bolinha (browsers modernos) */
+.values .value-card li::marker {
+  color: var(--secondary);  /* verde do tema */
+}
+
+.value-card {
+    background: var(--accent-light);
+    padding: 1.5rem;
+    border-radius: 12px;
+    border-left: 4px solid var(--primary);
+    border-top: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(43, 87, 151, 0.1);
+    border-top-color: var(--secondary);    
+}
+
+.value-card h4 {
+    color: var(--primary);
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+/* Services Section */
+#services {
+    background-color: var(--accent-light);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 2rem;
+}
+
+.service-card {
+    background: var(--text-light);
+    padding: 2rem;
+    border-radius: 12px;
+    transition: all 0.3s ease;
+    border-top: 4px solid transparent;
+    box-shadow: 0 4px 15px rgba(43, 87, 151, 0.08);
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(43, 87, 151, 0.15);
+    border-top-color: var(--secondary);
+}
+
+.service-icon {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 1.5rem;
+}
+
+.service-card h3 {
+    margin-bottom: 1rem;
+    color: var(--primary);
+}
+
+.service-card ul {
+    margin-top: 1.5rem;
+}
+
+.service-card li {
+    margin-bottom: 0.8rem;
+    position: relative;
+    padding-left: 1.5rem;
+    color: var(--text-dark);
+}
+
+.service-card li::before {
+    content: '●';
+    position: absolute;
+    left: 0;
+    color: var(--secondary);
+    font-weight: bold;
+}
+
+/* Benefits Section - CORRIGIDO */
+#benefits {
+    background-color: var(--text-light);
+}
+
+.benefits-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.benefits-list {
+    counter-reset: benefits-counter !important;
+    display: grid !important;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)) !important;
+    gap: 25px !important; /* ADICIONE ESTA LINHA */
+}
+
+.benefit-item {
+    position: relative !important;
+    padding: 2.5rem 2rem 2rem 6rem !important;
+    background: var(--accent-light) !important;
+    border-radius: 12px !important;
+    transition: all 0.3s ease !important;
+    min-height: 140px !important;
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    border-left: 4px solid var(--primary) !important;
+    margin-bottom: 0 !important; /* REMOVA O margin-bottom pois agora usamos gap */
+}
+
+.benefit-item:hover {
+    transform: translateY(-5px) !important;
+    box-shadow: 0 8px 25px rgba(43, 87, 151, 0.15) !important;
+    border-left-color: var(--secondary) !important;
+}
+.benefit-item::before {
+    counter-increment: benefits-counter !important;
+    content: counter(benefits-counter) !important;
+    position: absolute !important;
+    top: 50% !important;
+    left: 1rem !important;
+    transform: translateY(-50%) !important;
+    width: 3.5rem !important;
+    height: 3.5rem !important;
+    background: linear-gradient(135deg, var(--primary), var(--primary-dark)) !important;
+    color: var(--text-light) !important;
+    border-radius: 50% !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    font-weight: bold !important;
+    font-size: 1.2rem !important;
+    box-shadow: 0 4px 15px rgba(43, 87, 151, 0.3) !important;
+    z-index: 1 !important;
+}
+
+.benefit-item h3 {
+    color: var(--primary) !important;
+    margin-bottom: 0.8rem !important;
+    font-size: 1.3rem !important;
+    font-weight: 600 !important;
+    line-height: 1.3 !important;
+}
+
+.benefit-item p {
+    color: var(--text-dark) !important;
+    opacity: 0.9 !important;
+    line-height: 1.5 !important;
+    margin: 0 !important;
+    font-size: 0.95rem !important;
+}
+
+/* Contact Section */
+#contact {
+    background-color: var(--accent-light);
+}
+
+.contact-container {
+    display: flex;
+    gap: 3rem;
+}
+
+.contact-form {
+    flex: 1;
+    background: var(--text-light);
+    padding: 2rem;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(43, 87, 151, 0.1);
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 0.5rem;
+    color: var(--primary);
+    font-weight: 500;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background: var(--text-light);
+    border: 2px solid var(--border-light);
+    border-radius: 6px;
+    color: var(--text-dark);
+    font-family: 'Poppins', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(43, 87, 151, 0.1);
+}
+
+textarea.form-control {
+    min-height: 150px;
+    resize: vertical;
+}
+
+.submit-btn {
+    background: var(--primary);
+    color: var(--text-light);
+    width: 100%;
+    padding: 0.8rem;
+    border: none;
+    border-radius: 6px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(43, 87, 151, 0.2);
+}
+
+.submit-btn:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(43, 87, 151, 0.3);
+}
+
+.whatsapp-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    width: 100%;
+    padding: 0.8rem;
+    background: var(--whatsapp);
+    color: white;
+    border-radius: 6px;
+    font-weight: 600;
+    margin-top: 1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(37, 211, 102, 0.2);
+}
+
+.whatsapp-btn:hover {
+    background: var(--whatsapp-hover);
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+}
+
+.contact-info {
+    flex: 1;
+}
+
+.info-item {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    align-items: flex-start;
+    background: var(--text-light);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(43, 87, 151, 0.08);
+    transition: all 0.3s ease;
+}
+
+.info-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(43, 87, 151, 0.12);
+}
+
+.info-icon {
+    color: var(--primary);
+    font-size: 1.5rem;
+    margin-top: 0.3rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--header-bg);
+    padding: 4rem 0 2rem;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+    margin-bottom: 3rem;
+}
+
+.footer-col h3 {
+    color: var(--text-light);
+    margin-bottom: 1.5rem;
+    position: relative;
+    padding-bottom: 0.8rem;
+}
+
+.footer-col h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: var(--secondary);
+}
+
+.footer-logo {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.footer-about p {
+    color: rgba(255, 255, 255, 0.8);
+}
+
+.footer-links li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, 0.8);
+    transition: all 0.3s ease;
+}
+
+.footer-links li {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+.footer-links a:hover {
+    color: var(--text-light);
+    padding-left: 5px;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.social-link {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    color: var(--text-light);
+}
+
+.social-link:hover {
+    background: var(--secondary);
+    color: var(--text-light);
+    transform: translateY(-3px);
+}
+
+/* Personalização de hover por rede social */
+.social-link.instagram:hover {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af, #515bd4);
+    color: #fff;
+}
+
+.social-link.whatsapp:hover {
+    background: #25D366;
+    color: #fff;
+}
+
+/* Menu de WhatsApp – contêiner */
+.whatsapp-menu {
+    position: relative;
+}
+
+/* Dropdown do WhatsApp */
+.whatsapp-dropdown {
+    display: none;
+    position: absolute;
+    bottom: -5px;            /* faz o menu surgir logo abaixo do ícone */
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 6px;
+    padding: 0.5rem 0;
+    min-width: 160px;
+    text-align: left;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+    z-index: 10;
+}
+
+/* Links internos do dropdown */
+.whatsapp-option {
+    display: block;
+    padding: 0.4rem 1rem;
+    color: #fff;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.whatsapp-option:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.footer-bottom {
+    /*text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--text-light);
+    font-size: 0.9rem;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;             /* ajuste o valor conforme necessário */
+    padding-top: 2rem;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+    color: var(--text-light);
+    font-size: 0.9rem;
+    text-align: center;
+}
+
+/* Garante que o copyright ocupe toda a largura disponível e fique centralizado */
+footer .footer-bottom {
+    width: 100%;
+    margin-top: 2rem;              /* adiciona espaço acima, separando da última coluna */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    text-align: center;
+}
+
+
+.footer-bottom img  {
+    height: 32px;
+    width: auto;
+}
+
+.footer-bottom p {
+    color: #FFFFFF !important;
+    opacity: 1 !important;
+}
+
+/* WhatsApp Attendants Section */
+.whatsapp-attendants {
+    margin-top: 2.5rem;
+    text-align: center;
+}
+
+.whatsapp-attendants h3 {
+    color: var(--primary);
+    margin-bottom: 1.8rem;
+    font-size: 1.25rem;
+    position: relative;
+    display: inline-block;
+}
+
+.whatsapp-attendants h3::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background: var(--secondary);
+}
+
+.attendants-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 1.5rem;
+}
+
+.attendant-card {
+    width: 160px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: var(--text-dark);
+    transition: all 0.4s cubic-bezier(0.2, 0.8, 0.4, 1);
+    position: relative;
+    background: var(--text-light);
+    padding: 1.5rem;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(43, 87, 151, 0.08);
+}
+
+.attendant-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(43, 87, 151, 0.15);
+}
+
+.attendant-photo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 3px solid var(--primary);
+    margin-bottom: 15px;
+    position: relative;
+    transition: all 0.4s ease;
+    box-shadow: 0 5px 15px rgba(43, 87, 151, 0.1);
+}
+
+.attendant-card:hover .attendant-photo {
+    border-color: var(--secondary);
+    box-shadow: 0 8px 25px rgba(76, 175, 80, 0.2);
+}
+
+.attendant-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.4, 1);
+}
+
+.attendant-card:hover .attendant-photo img {
+    transform: scale(1.1);
+}
+
+.attendant-name {
+    font-weight: 500;
+    color: var(--primary);
+    text-align: center;
+    transition: color 0.3s;
+    font-size: 1.1rem;
+}
+
+.attendant-card:hover .attendant-name {
+    color: var(--secondary);
+}
+
+.whatsapp-badge-pulse {
+    position: absolute;
+    bottom: 10px;
+    right: 10px;
+    width: 32px;
+    height: 32px;
+    background: var(--whatsapp);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    animation: pulse 2s infinite;
+    border: 2px solid var(--primary);
+    font-size: 0.9rem;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.15); }
+    100% { transform: scale(1); }
+}
+
+.attendant-card::after {
+    content: attr(data-whatsapp);
+    position: absolute;
+    bottom: -40px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(43, 87, 151, 0.9);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    opacity: 0;
+    transition: opacity 0.3s;
+    white-space: nowrap;
+    pointer-events: none;
+}
+
+.attendant-card:hover::after {
+    opacity: 1;
+}
+
+/* ========================== */
+/* MOBILE AJUSTES */
+/* ========================== */
+
+/* Botão hambúrguer */
+.mobile-menu-btn{
+  display: none;       /* escondido no desktop */
+  background: none;    /* sem fundo */
+  border: 0;           /* sem borda */
+  font-size: 1.6rem;   /* tamanho do ícone */
+  cursor: pointer;     /* cursor de mãozinha */
+  color: #fff;         /* cor do ícone */
+}
+
+/* ========================== */
+/* VALIDAÇÃO DE FORMULÁRIO */
+/* ========================== */
+
+.form-control::placeholder {
+    color: #999;
+    opacity: 0.7;
+}
+
+.form-control:focus::placeholder {
+    opacity: 0.5;
+}
+
+/* Melhor contraste para labels */
+.form-group label {
+    color: var(--primary);
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+    display: block;
+}
+
+/* Estados dos campos */
+.form-control:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(43, 87, 151, 0.1);
+    outline: none;
+}
+
+.form-control.valid {
+    border-color: var(--success);
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+}
+
+.form-group {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+.form-control.error {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25) !important;
+}
+
+.form-control:focus.error {
+    border-color: #dc3545 !important;
+    box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.25) !important;
+}
+
+.error-message {
+    color: #dc3545 !important;
+    font-size: 0.875rem !important;
+    margin-top: 0.25rem !important;
+    display: block !important;
+}
+
+.error-icon {
+    position: absolute;
+    right: 12px;
+    top: 38px;
+    color: #dc3545;
+    font-size: 1rem;
+}
+
+/* Animações para o Toast */
+@keyframes slideIn {
+    from {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideOut {
+    from {
+        transform: translateX(0);
+        opacity: 1;
+    }
+    to {
+        transform: translateX(100%);
+        opacity: 0;
+    }
+}
+
+.form-toast {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 1rem 1.5rem;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    z-index: 10000;
+    animation: slideIn 0.3s ease;
+    max-width: 300px;
+    font-weight: 500;
+}
+
+.form-toast-success {
+    background: #28a745;
+    color: white;
+}
+
+.form-toast-error {
+    background: #dc3545;
+    color: white;
+}
+
+.form-toast-info {
+    background: var(--primary);
+    color: white;
+}
+
+/* Loading no botão */
+.submit-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+    transform: none !important;
+}
+
+.fa-spin {
+    animation: fa-spin 1s infinite linear;
+}
+
+@keyframes fa-spin {
+    0% {
+        transform: rotate(0deg);
+    }
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+/* Estilo para campos válidos */
+.form-control.valid {
+    border-color: #28a745 !important;
+}
+
+/* Ajustes para mobile */
+@media (max-width: 768px) {
+    .error-icon {
+        top: 35px;
+        right: 10px;
+    }
+    
+    .form-toast {
+        right: 10px;
+        left: 10px;
+        max-width: none;
+    }
+}
+
+/* ====== Breakpoint 768px ====== */
+@media (max-width: 768px) {
+
+  /* NAV MOBILE */
+  .nav-container { display: contents; }
+  .mobile-menu-btn{
+    display: block;
+    margin-left: auto;
+    color: #fff;
+    z-index: 1301;
+}
+
+  .nav-main{
+    position: fixed;
+    inset: 0 0 0 35%;
+    background: var(--header-bg);
+    transform: translateX(100%);
+    transition: transform .3s ease;
+    z-index: 1200;
+    padding-top: 6rem;
+    display: flex;
+  }
+  .nav-main ul{
+    flex-direction: column;
+    gap: 1rem;
+    padding: 0 1.5rem;
+  }
+   /* nav acima do header/backdrop */
+  .nav-main     { z-index: 2100; }
+  .nav-main.open{ transform: translateX(0); }
+/* backdrop entre o body e o header */
+  .nav-backdrop { z-index: 1500; }
+  .nav-backdrop{
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.4);
+    z-index: 1100;
+  }
+
+  /* Hero menor */
+  #home{ min-height: 70vh; padding-top: 3rem; }
+  .hero-content h1{ font-size: 1.9rem; }
+  .hero-content p{ font-size: 1rem; margin-bottom: 1.4rem; }
+  .hero-content .btn{ padding: .75rem 1.25rem; font-size: 1rem; }
+
+  /* Accordion mais tocável */
+  .accordion-header{ padding: 1.2rem; min-height: 56px; }
+
+  /* Ações de serviço */
+  .service-actions { flex-direction: column; }
+  .saiba-mais-btn { justify-content: center; width: 100%; }
+
+  /* Logo menor */
+  .logo-img { height: 50px; }
+
+  /* Sobre / contato em coluna */
+  .about-content { grid-template-columns: 1fr; gap: 2rem; }
+  .about-top { grid-template-columns: 1fr; gap: 2rem;}
+  .about-image {max-width: 280px; margin: 0 auto; order: -1; /* Coloca a imagem acima do texto no mobile */}
+  .about-image img { width: 100%;}
+  .values {grid-template-columns: 1fr;}
+  .contact-container { flex-direction: column; gap: 1.5rem; }
+  .contact-form { padding: 1.25rem; }
+
+  /* Footer em coluna */
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
+  }
+  .footer-col h3{ margin-bottom: 1rem; }
+
+  /* Títulos menores */
+  .section-title h2 { font-size: 1.8rem; }
+  .hero-content h1 { font-size: 2.2rem; }
+
+  /* Benefícios em coluna única - NOVO */
+  .benefits-list {
+    grid-template-columns: 1fr !important;
+    gap: 20px !important;
+  }
+  
+  .benefit-item {
+    padding: 1.5rem 1.5rem 1.5rem 4.5rem;
+    min-height: 100px;
+  }
+  
+  .benefit-item::before {
+    width: 3rem;
+    height: 3rem;
+    font-size: 1.1rem;
+    left: 1rem;
+  }
+  
+  .benefit-item h3 {
+    font-size: 1.1rem;
+  }
+  
+  .benefit-item p {
+    font-size: 0.9rem;
+  }
+}
+
+/* ====== Breakpoint 576px ====== */
+@media (max-width: 576px) {
+  /* Accordion compacto */
+  .accordion-header{ padding: 1rem; }
+  .accordion-content{ padding: 0 1rem; }
+  .accordion-card.active .accordion-content{ padding: 0 1rem 1rem; }
+
+  /* Grid de valores e serviços */
+  .values { grid-template-columns: 1fr; }
+  .services-grid { grid-template-columns: 1fr; }
+
+  /*img quem somos*/
+  .about-image {max-width: 250px;}
+  
+
+  /* Benefícios mais compactos - CORRIGIDO */
+  .benefit-item { 
+    padding: 1.25rem 1.25rem 1.25rem 4rem; 
+    min-height: 90px;
+  }
+  .benefit-item::before { 
+    width: 2.5rem; 
+    height: 2.5rem;
+    font-size: 1rem;
+    top: 50%; /* MANTIDO - centralização vertical */
+    left: 0.8rem; 
+    transform: translateY(-50%); /* MANTIDO - centralização vertical */
+  }
+
+  /* Atendentes empilhados */
+  .attendants-grid { flex-direction: column; align-items: center; }
+  .attendant-card { width: 140px; }
+
+  /* Dropdown WhatsApp ocupa toda a largura */
+  .contact-whatsapp .whatsapp-dropdown{
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+    transform: none;
+    min-width: 0;
+    width: 100%;
+    border-radius: 8px;
+    z-index: 2000;
+  }
+  .whatsapp-option{ padding: 12px 14px; }
+}

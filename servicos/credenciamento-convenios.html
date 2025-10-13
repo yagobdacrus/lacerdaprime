@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Credenciamento de Convênios Médicos | Lacerda Prime</title>
+    <meta name="description" content="Credenciamento estratégico de convênios médicos com foco no crescimento da sua clínica ou consultório. Diagnóstico especializado e alternativas personalizadas.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <style>
+        .service-detail {
+            padding: 8rem 0 5rem;
+            background-color: var(--text-light);
+        }
+        
+        .service-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .service-header h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .service-header .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            opacity: 0.8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .service-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .highlight-box {
+            background: var(--accent-light);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            margin: 2rem 0;
+        }
+        
+        .process-steps {
+            background: var(--text-light);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(43, 87, 151, 0.08);
+            margin: 2rem 0;
+        }
+        
+        .process-steps h3 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        
+        .steps-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .step-item {
+            background: var(--accent-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            position: relative;
+            border-top: 3px solid var(--secondary);
+        }
+        
+        .step-number {
+            background: var(--primary);
+            color: var(--text-light);
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin: 0 auto 1rem;
+        }
+        
+        .step-item h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+        
+        .benefits-section {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+        }
+        
+        .benefits-section h3 {
+            color: var(--text-light);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .benefit-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .benefit-card i {
+            color: var(--secondary);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .benefit-card h4 {
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+        
+        .benefit-card p {
+            color: var(--text-light);
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+        
+        .expertise-box {
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+        
+        .expertise-box h3 {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+        
+        .expertise-box p {
+            color: var(--text-light);
+            opacity: 0.95;
+        }
+        
+        .cta-section {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--text-light);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+        }
+        
+        .cta-section h3 {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+        
+        .cta-section p {
+            color: var(--text-light);
+            opacity: 0.9;
+            margin-bottom: 2rem;
+        }
+        
+        .cta-btn {
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-btn:hover {
+            background: #45a049;
+            transform: translateY(-2px);
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--primary);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            font-weight: 500;
+        }
+        
+        .back-link:hover {
+            color: var(--primary-dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <a href="../index.html#home" class="logo">
+                    <img src="../assets/img/logo.png" alt="Lacerda Prime" class="logo-img">
+                </a>
+                
+                <button class="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <div class="nav-container">
+                    <nav class="nav-main">
+                        <ul>
+                            <li><a href="../index.html#home">Início</a></li>
+                            <li><a href="../index.html#about">Sobre</a></li>
+                            <li><a href="../index.html#services">Serviços</a></li>
+                            <li><a href="../index.html#contact">Contato</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Service Detail Section -->
+    <section class="service-detail">
+        <div class="container">
+            <a href="../index.html#services" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                Voltar para Serviços
+            </a>
+            
+            <div class="service-header">
+                <h1><i class="fas fa-handshake"></i> Credenciamento de Convênios Médicos</h1>
+                <p class="subtitle">Estratégias personalizadas de credenciamento com foco no crescimento sustentável da sua instituição</p>
+            </div>
+            
+            <div class="service-content">
+                <div class="highlight-box">
+                    <p>Através de uma <strong>equipe especializada</strong>, a LACERDA PRIME desenvolve um <strong>diagnóstico minucioso das instituições de Saúde</strong> e apresenta alternativas personalizadas e estratégias de credenciamentos com foco no crescimento da sua clínica ou consultório.</p>
+                </div>
+                
+                <div class="process-steps">
+                    <h3>Nosso Processo de Credenciamento</h3>
+                    <div class="steps-grid">
+                        <div class="step-item">
+                            <div class="step-number">1</div>
+                            <h4>Diagnóstico</h4>
+                            <p>Análise completa da sua instituição e necessidades específicas</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">2</div>
+                            <h4>Estratégia</h4>
+                            <p>Desenvolvimento de plano personalizado de credenciamento</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">3</div>
+                            <h4>Execução</h4>
+                            <p>Implementação das estratégias com acompanhamento especializado</p>
+                        </div>
+                        <div class="step-item">
+                            <div class="step-number">4</div>
+                            <h4>Monitoramento</h4>
+                            <p>Acompanhamento contínuo dos resultados e ajustes necessários</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="benefits-section">
+                    <h3>Benefícios do Credenciamento Estratégico</h3>
+                    <div class="benefits-grid">
+                        <div class="benefit-card">
+                            <i class="fas fa-chart-line"></i>
+                            <h4>Crescimento Sustentável</h4>
+                            <p>Expansão planejada e controlada da sua base de pacientes</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i class="fas fa-users"></i>
+                            <h4>Diversificação</h4>
+                            <p>Ampliação do portfólio de convênios atendidos</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i class="fas fa-dollar-sign"></i>
+                            <h4>Rentabilidade</h4>
+                            <p>Seleção de convênios com melhor retorno financeiro</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Segurança</h4>
+                            <p>Redução de riscos através de análise criteriosa</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i class="fas fa-clock"></i>
+                            <h4>Agilidade</h4>
+                            <p>Processo otimizado com nossa experiência</p>
+                        </div>
+                        <div class="benefit-card">
+                            <i class="fas fa-handshake"></i>
+                            <h4>Relacionamento</h4>
+                            <p>Construção de parcerias sólidas e duradouras</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="expertise-box">
+                    <h3><i class="fas fa-star"></i> Nossa Expertise</h3>
+                    <p>Contamos com profissionais especializados que possuem vasto conhecimento do mercado de saúde suplementar, conhecendo as particularidades de cada operadora e os melhores caminhos para um credenciamento bem-sucedido.</p>
+                    
+                    <p>Nossa abordagem considera não apenas a viabilidade do credenciamento, mas também o impacto na operação, fluxo de caixa e crescimento estratégico da sua instituição.</p>
+                </div>
+                
+                <div class="highlight-box">
+                    <h3>Tipos de Credenciamento que Atendemos</h3>
+                    <ul style="list-style: none; padding: 0;">
+                        <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-light);"><i class="fas fa-check" style="color: var(--secondary); margin-right: 0.5rem;"></i> Clínicas Médicas</li>
+                        <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-light);"><i class="fas fa-check" style="color: var(--secondary); margin-right: 0.5rem;"></i> Consultórios Especializados</li>
+                        <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-light);"><i class="fas fa-check" style="color: var(--secondary); margin-right: 0.5rem;"></i> Laboratórios de Análises Clínicas</li>
+                        <li style="padding: 0.5rem 0; border-bottom: 1px solid var(--border-light);"><i class="fas fa-check" style="color: var(--secondary); margin-right: 0.5rem;"></i> Centros de Diagnóstico por Imagem</li>
+                        <li style="padding: 0.5rem 0;"><i class="fas fa-check" style="color: var(--secondary); margin-right: 0.5rem;"></i> Hospitais e Maternidades</li>
+                    </ul>
+                </div>
+                
+                <div class="cta-section">
+                    <h3>Pronto para Expandir seus Convênios?</h3>
+                    <p>Nossa equipe especializada está pronta para desenvolver a estratégia ideal de credenciamento para sua instituição.</p>
+                    <a href="../index.html#contact" class="cta-btn">Solicite uma Consultoria</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#home">Início</a></li>
+                        <li><a href="../index.html#about">Sobre</a></li>
+                        <li><a href="../index.html#services">Serviços</a></li>
+                        <li><a href="../index.html#contact">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Serviços</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#services">Administração</a></li>
+                        <li><a href="../index.html#services">Comércio Internacional</a></li>
+                        <li><a href="../index.html#services">Faturamento Hospitalar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contato</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+5521978945732">+55 21 97894‑5732</a></li>
+                        <li><a href="tel:+5521992976624">+55 21 99297‑6624</a></li>
+                        <li><a href="mailto:lacerdaprimeconsultoria@gmail.com">lacerdaprimeconsultoria@gmail.com</a></li>
+                        <li>Niterói – Rio de Janeiro</li>
+                    </ul>
+                     <!-- Ícones de redes sociais -->
+                    <div class="social-links">
+                        <!-- Instagram direto -->
+                        <a href="https://www.instagram.com/lacerdaprime?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-link instagram" target="_blank" rel="noopener">
+                        <i class="fab fa-instagram"></i>
+                        </a>
+                        <!-- WhatsApp com dropdown -->
+                        <div class="whatsapp-menu">
+                            <a href="#" class="social-link whatsapp whatsapp-trigger">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <div class="whatsapp-dropdown">
+                                <a href="https://wa.me/5521978945732" class="whatsapp-option" target="_blank" rel="noopener">
+                                Falar com Débora
+                                </a>
+                                <a href="https://wa.me/5521992976624" class="whatsapp-option" target="_blank" rel="noopener">
+                                Falar com Eric
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lacerda Prime. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Consultoria e Auditoria Administrativa | Lacerda Prime</title>
+    <meta name="description" content="Consultoria hospitalar especializada para melhorar processos internos, elevar qualidade dos serviços e reduzir custos operacionais.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <style>
+        .service-detail {
+            padding: 8rem 0 5rem;
+            background-color: var(--text-light);
+        }
+        
+        .service-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        .service-header h1 {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .service-header .subtitle {
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            opacity: 0.8;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        
+        .service-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .highlight-box {
+            background: var(--accent-light);
+            padding: 2rem;
+            border-radius: 12px;
+            border-left: 4px solid var(--primary);
+            margin: 2rem 0;
+        }
+        
+        .objectives-section {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            margin: 3rem 0;
+        }
+        
+        .objectives-section h3 {
+            color: var(--text-light);
+            text-align: center;
+            margin-bottom: 2rem;
+        }
+        
+        .objectives-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+        }
+        
+        .objective-item {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+        }
+        
+        .objective-item i {
+            color: var(--secondary);
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+        
+        .objective-item h4 {
+            color: var(--text-light);
+            margin-bottom: 0.5rem;
+        }
+        
+        .objective-item p {
+            color: var(--text-light);
+            opacity: 0.9;
+            font-size: 0.9rem;
+        }
+        
+        .benefits-section {
+            background: var(--text-light);
+            padding: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(43, 87, 151, 0.08);
+            margin: 2rem 0;
+        }
+
+        .benefits-section h3 {
+            color: var(--primary);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+
+        /* USANDO CLASSES ESPECÍFICAS para não conflitar com o CSS principal */
+        .consultoria-benefits-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1rem;
+        }
+
+        .consultoria-benefit-item {
+            background: var(--accent-light);
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 3px solid var(--secondary);
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+        }
+
+        .consultoria-benefit-item i {
+            color: var(--primary);
+            font-size: 1.2rem;
+            margin-top: 0.2rem;
+            min-width: 20px;
+        }
+
+        .consultoria-benefit-content h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+            font-size: 1rem;
+        }
+
+        .consultoria-benefit-content p {
+            color: var(--text-dark);
+            opacity: 0.8;
+            font-size: 0.9rem;
+            margin: 0;
+        }
+        
+        .impact-stats {
+            background: var(--secondary);
+            color: var(--text-light);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+        }
+        
+        .impact-stats h3 {
+            color: var(--text-light);
+            margin-bottom: 2rem;
+        }
+        
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--text-light);
+            display: block;
+        }
+        
+        .stat-label {
+            color: var(--text-light);
+            opacity: 0.9;
+            margin-top: 0.5rem;
+            font-size: 0.9rem;
+        }
+        
+        .methodology-box {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: var(--text-light);
+            padding: 2rem;
+            border-radius: 12px;
+            margin: 2rem 0;
+        }
+        
+        .methodology-box h3 {
+            color: var(--text-light);
+            margin-bottom: 1rem;
+        }
+        
+        .methodology-box p {
+            color: var(--text-light);
+            opacity: 0.95;
+        }
+        
+        .cta-section {
+            background: var(--accent-light);
+            padding: 3rem 2rem;
+            border-radius: 12px;
+            text-align: center;
+            margin: 3rem 0;
+            border: 2px solid var(--primary);
+        }
+        
+        .cta-section h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+        
+        .cta-section p {
+            color: var(--text-dark);
+            opacity: 0.8;
+            margin-bottom: 2rem;
+        }
+        
+        .cta-btn {
+            background: var(--primary);
+            color: var(--text-light);
+            padding: 1rem 2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .cta-btn:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+        }
+        
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            color: var(--primary);
+            text-decoration: none;
+            margin-bottom: 2rem;
+            font-weight: 500;
+        }
+        
+        .back-link:hover {
+            color: var(--primary-dark);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-container">
+                <a href="../index.html#home" class="logo">
+                    <img src="../assets/img/logo.png" alt="Lacerda Prime" class="logo-img">
+                </a>
+                
+                <button class="mobile-menu-btn" aria-label="Abrir menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+
+                <div class="nav-container">
+                    <nav class="nav-main">
+                        <ul>
+                            <li><a href="../index.html#home">Início</a></li>
+                            <li><a href="../index.html#about">Sobre</a></li>
+                            <li><a href="../index.html#services">Serviços</a></li>
+                            <li><a href="../index.html#contact">Contato</a></li>
+                        </ul>
+                    </nav>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Service Detail Section -->
+    <section class="service-detail">
+        <div class="container">
+            <a href="../index.html#services" class="back-link">
+                <i class="fas fa-arrow-left"></i>
+                Voltar para Serviços
+            </a>
+            
+            <div class="service-header">
+                <h1><i class="fas fa-chart-line"></i> Consultoria e Auditoria Administrativa</h1>
+                <p class="subtitle">Serviço especializado para melhorar processos internos, elevar qualidade e reduzir custos operacionais</p>
+            </div>
+            
+            <div class="service-content">
+                <div class="highlight-box">
+                    <p class="alinhamento">A <strong>consultoria hospitalar</strong> é um serviço especializado voltado para instituições que buscam melhorar seus processos internos, elevar a qualidade dos serviços prestados e reduzir custos operacionais.</p>
+                </div>
+                
+                <div class="objectives-section">
+                    <h3>Nossos Objetivos</h3>
+                    <div class="objectives-grid">
+                        <div class="objective-item">
+                            <i class="fas fa-cogs"></i>
+                            <h4>Eficiência</h4>
+                            <p>Aumentar a eficiência da gestão administrativa</p>
+                        </div>
+                        <div class="objective-item">
+                            <i class="fas fa-search"></i>
+                            <h4>Oportunidades</h4>
+                            <p>Identificar oportunidades de melhoria</p>
+                        </div>
+                        <div class="objective-item">
+                            <i class="fas fa-optimize"></i>
+                            <h4>Otimização</h4>
+                            <p>Otimizar o uso de recursos disponíveis</p>
+                        </div>
+                        <div class="objective-item">
+                            <i class="fas fa-trophy"></i>
+                            <h4>Performance</h4>
+                            <p>Garantir maior desempenho financeiro e operacional</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="benefits-section">
+                    <h3>Benefícios da Nossa Consultoria</h3>
+                    <div class="consultoria-benefits-list">
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-sync-alt"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Otimização de Processos</h4>
+            <p>Eliminação de retrabalho e desperdícios operacionais</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-file-contract"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Revisão de Contratos</h4>
+            <p>Reajuste imediato dos contratos ativos com foco em rentabilidade</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-arrow-up"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Aumento de Receita</h4>
+            <p>Treinamento na cobrança correta de todos os serviços prestados</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-shield-alt"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Redução de Perdas</h4>
+            <p>Análise minuciosa das faturas e contratos</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-bug"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Identificação de Falhas</h4>
+            <p>Detecção de falhas ocultas que impactam no faturamento</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-users"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Capacitação da Equipe</h4>
+            <p>Supervisão e treinamento aumentando a produtividade</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-chart-bar"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Avaliação de Desempenho</h4>
+            <p>Análise de processos e colaboradores com foco em resultados</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-file-alt"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Relatórios Mensais</h4>
+            <p>Criação e apresentação de estatísticas detalhadas</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-route"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Fluxos Eficientes</h4>
+            <p>Implantação de workflows acelerando o faturamento</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-eye"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Visão Real</h4>
+            <p>Relatórios claros e objetivos dos resultados</p>
+        </div>
+    </div>
+    <div class="consultoria-benefit-item">
+        <i class="fas fa-graduation-cap"></i>
+        <div class="consultoria-benefit-content">
+            <h4>Treinamento Contínuo</h4>
+            <p>Capacitação de novos funcionários</p>
+        </div>
+    </div>
+</div>
+                </div>
+                
+                <div class="impact-stats">
+                    <h3>Impacto dos Nossos Serviços</h3>
+                    <p>Resultados médios obtidos pelos nossos clientes</p>
+                    <div class="stats-grid">
+                        <div class="stat-item">
+                            <span class="stat-number">40%</span>
+                            <div class="stat-label">Redução de Custos</div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">60%</span>
+                            <div class="stat-label">Aumento de Eficiência</div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">25%</span>
+                            <div class="stat-label">Crescimento da Receita</div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">90%</span>
+                            <div class="stat-label">Satisfação dos Clientes</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="methodology-box">
+                    <h3><i class="fas fa-lightbulb"></i> Nossa Metodologia</h3>
+                    <p class="alinhamento">Utilizamos uma abordagem sistemática que combina análise técnica, experiência prática e conhecimento profundo do setor de saúde. Nossa equipe trabalha de forma integrada com sua instituição, garantindo que as melhorias sejam sustentáveis e alinhadas com seus objetivos estratégicos.</p>
+                    
+                    <p>Cada projeto é único e recebe um plano personalizado, desenvolvido após diagnóstico completo da situação atual e definição clara dos objetivos a serem alcançados.</p>
+                </div>
+                
+                <div class="cta-section">
+                    <h3>Transforme sua Gestão Administrativa</h3>
+                    <p class="alinhamento">Nossa consultoria especializada pode revolucionar a eficiência da sua instituição. Entre em contato e descubra como podemos ajudar você a alcançar resultados excepcionais.</p>
+                    <a href="../index.html#contact" class="cta-btn">Solicite uma Avaliação</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Links Rápidos</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#home">Início</a></li>
+                        <li><a href="../index.html#about">Sobre</a></li>
+                        <li><a href="../index.html#services">Serviços</a></li>
+                        <li><a href="../index.html#contact">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Serviços</h3>
+                    <ul class="footer-links">
+                        <li><a href="../index.html#services">Administração</a></li>
+                        <li><a href="../index.html#services">Comércio Internacional</a></li>
+                        <li><a href="../index.html#services">Faturamento Hospitalar</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contato</h3>
+                    <ul class="footer-links">
+                        <li><a href="tel:+5521978945732">+55 21 97894‑5732</a></li>
+                        <li><a href="tel:+5521992976624">+55 21 99297‑6624</a></li>
+                        <li><a href="mailto:lacerdaprimeconsultoria@gmail.com">lacerdaprimeconsultoria@gmail.com</a></li>
+                        <li>Niterói – Rio de Janeiro</li>
+                    </ul>
+                     <!-- Ícones de redes sociais -->
+                    <div class="social-links">
+                        <!-- Instagram direto -->
+                        <a href="https://www.instagram.com/lacerdaprime?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="social-link instagram" target="_blank" rel="noopener">
+                        <i class="fab fa-instagram"></i>
+                        </a>
+                        <!-- WhatsApp com dropdown -->
+                        <div class="whatsapp-menu">
+                            <a href="#" class="social-link whatsapp whatsapp-trigger">
+                                <i class="fab fa-whatsapp"></i>
+                            </a>
+                            <div class="whatsapp-dropdown">
+                                <a href="https://wa.me/5521978945732" class="whatsapp-option" target="_blank" rel="noopener">
+                                Falar com Débora
+                                </a>
+                                <a href="https://wa.me/5521992976624" class="whatsapp-option" target="_blank" rel="noopener">
+                                Falar com Eric
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Lacerda Prime. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>
+
