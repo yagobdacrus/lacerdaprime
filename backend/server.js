@@ -11,7 +11,12 @@ const app = express();
 // ==================== MIDDLEWARES DE SEGURANÇA ====================
 app.use(helmet());
 app.use(cors({
-  origin: ['http://localhost:3000', 'http://127.0.0.1:5500'],
+  origin: [
+    'http://localhost:3000', 
+    'http://127.0.0.1:5500',
+    'https://lacerdaprime.vercel.app',
+    'https://lacerdaprime.vercel.app'
+  ],
   credentials: false
 }));
 

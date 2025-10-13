@@ -1,11 +1,12 @@
 {
-  "name": "lacerda-prime-backend",
+  "name": "lacerda-prime-completo",
   "version": "1.0.0",
-  "description": "Backend seguro para Lacerda Prime",
+  "description": "Site profissional Lacerda Prime com backend seguro",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "build": "echo 'Build completo'"
   },
   "dependencies": {
     "express": "^4.18.2",
