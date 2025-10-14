@@ -112,7 +112,7 @@
     }, ms);
   };
 
-  // Submit - USANDO SEU BACKEND NODE.JS ---------------------
+
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
     
@@ -134,7 +134,6 @@
     submitBtn.innerHTML = '<i class="fas fa-spinner fa-spin"></i>&nbsp;Enviando...';
 
     try {
-      // ✅ USANDO SEU BACKEND NODE.JS (já testado e funcionando)
       const response = await fetch('/api/contact', {
         method: 'POST',
         headers: {
@@ -151,16 +150,18 @@
       const result = await response.json();
 
       if (result.success) {
-        showToast('Mensagem enviada com sucesso! Entraremos em contato em breve.', 'success');
+        showToast(result.message || 'Mensagem enviada com sucesso! Entraremos em contato em breve.', 'success');
         form.reset();
         Object.values(fields).forEach(clearError);
       } else {
-        showToast(result.errors?.[0]?.msg || 'Erro ao enviar mensagem.', 'error');
+        // ✅ AGORA LIDA MELHOR COM ERROS
+        const errorMsg = result.error || result.errors?.[0]?.msg || 'Erro ao enviar mensagem.';
+        showToast(errorMsg, 'error');
       }
       
     } catch (err) {
       console.error('Erro:', err);
-      showToast('Falha ao enviar. Tente novamente ou entre em contato diretamente.', 'error');
+      showToast('Falha de conexão. Verifique sua internet e tente novamente.', 'error');
     } finally {
       submitBtn.disabled = false;
       submitBtn.innerHTML = original;

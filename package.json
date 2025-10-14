@@ -1,0 +1,11 @@
+{
+  "name": "lacerdaprime",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Site Lacerda Prime",
+  "scripts": {
+    "dev": "echo 'Development mode'",
+    "build": "echo 'Build complete'",
+    "start": "echo 'Server started'"
+  }
+}
