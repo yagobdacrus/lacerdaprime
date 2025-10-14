@@ -1,9 +1,6 @@
 {
   "name": "lacerdaprime",
-  "version": "1.0.0", 
+  "version": "1.0.0",
   "type": "module",
-  "scripts": {
-    "dev": "echo 'Development'",
-    "build": "echo 'Build complete'"
-  }
+  "scripts": { }
 }
