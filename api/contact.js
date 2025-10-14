@@ -1,7 +1,7 @@
-// api/contact.js - VERSÃO SIMPLIFICADA PARA VERCEL
-const nodemailer = require('nodemailer');
+// api/contact.js - VERSÃO 100% CORRIGIDA
+import nodemailer from 'nodemailer';
 
-// Configuração do email (use variáveis de ambiente no Vercel)
+// Configuração do email
 const transporter = nodemailer.createTransporter({
   service: 'gmail',
   auth: {

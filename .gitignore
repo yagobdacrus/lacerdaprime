@@ -28,3 +28,4 @@ logs/
 
 # Vercel
 .vercel/
+.vercel
