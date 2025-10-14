@@ -1,4 +1,4 @@
-// validation.js - VERSÃO CORRIGIDA (usando seu backend)
+// validation.js - VERSÃO FINAL (compatível com backend da Vercel)
 (function () {
   const form = document.getElementById('contact-form');
   if (!form) return;
@@ -112,14 +112,14 @@
     }, ms);
   };
 
-
+  // Submissão ----------------------------------------------
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
-    
+
     const allEmpty = Object.values(fields).every(field => !field.value.trim());
     if (allEmpty) {
-        showToast('Preencha pelo menos um campo para enviar a mensagem.', 'error');
-        return;
+      showToast('Preencha pelo menos um campo para enviar a mensagem.', 'error');
+      return;
     }
 
     const ok = validateName() && validateEmail() && validatePhone() && validateMessage();
@@ -143,22 +143,21 @@
           name: fields.name.value.trim(),
           email: fields.email.value.trim(),
           phone: fields.phone.value.trim(),
-          message: fields.message.value.trim()
-        })
+          message: fields.message.value.trim(),
+        }),
       });
 
-      const result = await response.json();
+      let result = {};
+      try { result = await response.json(); } catch (_) {}
 
-      if (result.success) {
+      if (!response.ok || result.error) {
+        const errorMsg = result.error || 'Erro ao enviar mensagem.';
+        showToast(errorMsg, 'error');
+      } else {
         showToast(result.message || 'Mensagem enviada com sucesso! Entraremos em contato em breve.', 'success');
         form.reset();
         Object.values(fields).forEach(clearError);
-      } else {
-        // ✅ AGORA LIDA MELHOR COM ERROS
-        const errorMsg = result.error || result.errors?.[0]?.msg || 'Erro ao enviar mensagem.';
-        showToast(errorMsg, 'error');
       }
-      
     } catch (err) {
       console.error('Erro:', err);
       showToast('Falha de conexão. Verifique sua internet e tente novamente.', 'error');
